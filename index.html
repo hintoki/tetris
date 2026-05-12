@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테트리스</title>
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <a class="nav-brand" href="#">🟦 테트리스</a>
+    <ul class="nav-links">
+      <li><a class="nav-link" href="#about">소개</a></li>
+      <li><a class="nav-link" href="#how-to-play">게임 방법</a></li>
+      <li><a class="nav-link" href="#scores">점수표</a></li>
+      <li><a class="nav-btn" href="game.html">게임 시작 →</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- ── Hero ── -->
+    <section class="hero" id="about">
+      <div class="hero-content">
+        <p class="hero-eyebrow">클래식 블록 퍼즐</p>
+        <h1 class="hero-title">테트리스</h1>
+        <p class="hero-desc">블록을 쌓고, 라인을 지우고, 최고 점수에 도전하세요.<br>키보드 하나로 즐기는 순수한 집중의 게임.</p>
+        <a class="btn btn-primary ripple" href="game.html">지금 플레이</a>
+      </div>
+      <div class="hero-board" aria-hidden="true">
+        <div class="mini-board">
+          <div class="mini-row"><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="cT"></span><span class="c0"></span><span class="c0"></span></div>
+          <div class="mini-row"><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="cT"></span><span class="cT"></span><span class="cT"></span><span class="c0"></span><span class="c0"></span></div>
+          <div class="mini-row"><span class="c0"></span><span class="c0"></span><span class="cI"></span><span class="cI"></span><span class="cI"></span><span class="cI"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span></div>
+          <div class="mini-row"><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="cO"></span><span class="cO"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span></div>
+          <div class="mini-row"><span class="c0"></span><span class="cJ"></span><span class="c0"></span><span class="cO"></span><span class="cO"></span><span class="cS"></span><span class="cS"></span><span class="c0"></span><span class="c0"></span><span class="c0"></span></div>
+          <div class="mini-row"><span class="cJ"></span><span class="cJ"></span><span class="cJ"></span><span class="c0"></span><span class="cS"></span><span class="cS"></span><span class="cZ"></span><span class="cZ"></span><span class="c0"></span><span class="c0"></span></div>
+          <div class="mini-row"><span class="cL"></span><span class="c0"></span><span class="c0"></span><span class="cL"></span><span class="cL"></span><span class="cL"></span><span class="c0"></span><span class="cZ"></span><span class="cZ"></span><span class="cO"></span></div>
+          <div class="mini-row full"><span class="cI"></span><span class="cI"></span><span class="cI"></span><span class="cI"></span><span class="cJ"></span><span class="cJ"></span><span class="cJ"></span><span class="cT"></span><span class="cT"></span><span class="cO"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── How to Play ── -->
+    <section class="section" id="how-to-play">
+      <h2 class="section-title">게임 방법</h2>
+      <div class="cards-grid">
+        <div class="card fade-card">
+          <div class="card-icon">⬅ ➡</div>
+          <h3 class="card-title">이동</h3>
+          <p class="card-body">방향키 <kbd>←</kbd> <kbd>→</kbd>로 블록을 좌우로 이동합니다.</p>
+        </div>
+        <div class="card fade-card">
+          <div class="card-icon">🔄</div>
+          <h3 class="card-title">회전</h3>
+          <p class="card-body"><kbd>↑</kbd>를 누르면 블록이 시계 방향으로 90° 회전합니다.</p>
+        </div>
+        <div class="card fade-card">
+          <div class="card-icon">⬇</div>
+          <h3 class="card-title">소프트 드롭</h3>
+          <p class="card-body"><kbd>↓</kbd>를 누르면 블록을 빠르게 내립니다.</p>
+        </div>
+        <div class="card fade-card">
+          <div class="card-icon">🚀</div>
+          <h3 class="card-title">하드 드롭</h3>
+          <p class="card-body"><kbd>Space</kbd>로 블록을 즉시 바닥까지 떨어뜨립니다.</p>
+        </div>
+        <div class="card fade-card">
+          <div class="card-icon">⏸</div>
+          <h3 class="card-title">일시 정지</h3>
+          <p class="card-body"><kbd>P</kbd>로 게임을 일시 정지하거나 재개합니다.</p>
+        </div>
+        <div class="card fade-card">
+          <div class="card-icon">🎵</div>
+          <h3 class="card-title">음악</h3>
+          <p class="card-body"><kbd>M</kbd>으로 배경 음악을 켜거나 끕니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Score Table ── -->
+    <section class="section" id="scores">
+      <h2 class="section-title">점수 체계</h2>
+      <p class="section-desc">한 번에 더 많은 라인을 지울수록 보너스 점수가 올라갑니다. 레벨이 높을수록 점수도 배가됩니다.</p>
+      <div class="table-wrap">
+        <table class="score-table">
+          <thead>
+            <tr>
+              <th>지운 라인 수</th>
+              <th>이름</th>
+              <th>기본 점수</th>
+              <th>레벨 배수</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1줄</td>
+              <td>싱글</td>
+              <td>100</td>
+              <td>× 레벨</td>
+            </tr>
+            <tr>
+              <td>2줄</td>
+              <td>더블</td>
+              <td>300</td>
+              <td>× 레벨</td>
+            </tr>
+            <tr>
+              <td>3줄</td>
+              <td>트리플</td>
+              <td>500</td>
+              <td>× 레벨</td>
+            </tr>
+            <tr class="highlight">
+              <td>4줄</td>
+              <td>🎉 테트리스!</td>
+              <td>800</td>
+              <td>× 레벨</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="level-info">
+        <div class="level-card fade-card">
+          <span class="level-num">10</span>
+          <span class="level-label">라인마다 레벨업</span>
+        </div>
+        <div class="level-card fade-card">
+          <span class="level-num">10</span>
+          <span class="level-label">레벨까지 속도 증가</span>
+        </div>
+        <div class="level-card fade-card">
+          <span class="level-num">0.1s</span>
+          <span class="level-label">최고 레벨 드롭 간격</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>테트리스 &copy; 2025 &nbsp;|&nbsp; <a href="game.html">게임 시작</a></p>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>

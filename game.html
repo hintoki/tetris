@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테트리스 — 게임</title>
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+  <header class="game-header">
+    <a class="back-link" href="index.html">← 메인</a>
+    <span class="game-title">테트리스</span>
+    <span></span>
+  </header>
+
+  <div class="game-wrap">
+
+    <!-- 메인 캔버스 -->
+    <div class="canvas-container">
+      <canvas id="board" width="300" height="600"></canvas>
+    </div>
+
+    <!-- 사이드바 -->
+    <aside class="sidebar">
+
+      <div class="info-block">
+        <span class="info-label">점수</span>
+        <span class="info-value" id="score">0</span>
+      </div>
+      <div class="info-block">
+        <span class="info-label">레벨</span>
+        <span class="info-value" id="level">1</span>
+      </div>
+      <div class="info-block">
+        <span class="info-label">라인</span>
+        <span class="info-value" id="lines">0</span>
+      </div>
+
+      <div class="next-block">
+        <span class="info-label">다음 블록</span>
+        <canvas id="next" width="120" height="100"></canvas>
+      </div>
+
+      <div class="controls">
+        <button class="btn-game" id="startBtn">시작</button>
+        <button class="btn-game" id="pauseBtn" disabled>일시정지</button>
+        <button class="btn-game btn-mute" id="muteBtn">🔊 음악</button>
+      </div>
+
+      <div class="key-guide">
+        <p><kbd>←</kbd><kbd>→</kbd> 이동</p>
+        <p><kbd>↑</kbd> 회전</p>
+        <p><kbd>↓</kbd> 소프트 드롭</p>
+        <p><kbd>Space</kbd> 하드 드롭</p>
+        <p><kbd>P</kbd> 일시정지</p>
+        <p><kbd>M</kbd> 음악</p>
+      </div>
+
+    </aside>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
